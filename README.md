@@ -4,7 +4,7 @@ Visible Windows PowerShell SSH session shared by you and Codex. Codex can read i
 
 ## Install
 
-1. Download the release ZIP and extract it anywhere.
+1. Download [shared-ssh-terminal-0.2.0.zip](shared-ssh-terminal-0.2.0.zip) and extract it anywhere.
 2. Double-click `install.cmd`.
 3. Close Codex completely and start it again.
 
