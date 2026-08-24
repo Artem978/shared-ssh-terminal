@@ -4,7 +4,7 @@ Visible Windows PowerShell SSH session shared by you and Codex. Codex can read i
 
 ## Install
 
-1. Download [shared-ssh-terminal-0.2.0.zip](shared-ssh-terminal-0.2.0.zip) and extract it anywhere.
+1. Download [shared-ssh-terminal-0.2.0.zip](https://github.com/Artem978/shared-ssh-terminal/raw/refs/heads/main/shared-ssh-terminal-0.2.0.zip) and extract it anywhere.
 2. Double-click `install.cmd`.
 3. Close Codex completely and start it again.
 
@@ -31,8 +31,4 @@ Type SSH passwords, key passphrases, and host-key confirmations only in the visi
 
 The plugin opens SSH connections only to the host entered by the user. It does not bundle keys or passwords, and it does not send telemetry. The included askpass helper is source-available in `server/askpass/SharedSshAskpass.cs`; its binary is not code-signed.
 
-Read [SECURITY.md](SECURITY.md) before using this plugin on production systems.
-
-## License
-
-[MIT](plugins/shared-ssh-terminal/LICENSE)
+The ZIP contains the complete source code, `SECURITY.md`, and the MIT license.
